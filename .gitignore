@@ -1,0 +1,14 @@
+# Python ignores
+__pycache__/
+venv/
+*.pyc
+
+# Node ignores
+node_modules/
+dist/
+
+# Large File Throttling (Crucial for AI projects)
+backend/models/*.pt
+backend/models/*.pth
+backend/videos/*.mp4
+backend/outputs/*.mp4
